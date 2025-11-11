@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>Arrays</title>
+</head>
+<body>
+    <H1>JavaScript Objects Data stucture and array</H1>
+
+   <script>
+    var students = {
+        name: "John",
+        age: 21,
+        course: "BCA",
+        hobbies: "Drawing"
+    };
+
+    var colors = ["Red", "Green", "Blue", "Yellow"];
+    document.write("Student Name: " + students.name + "<br>");
+
+    document.write("Before popping, the colors are: " + colors.join(">") + "<br>");
+    document.write("My favourite color is: " + colors[3] + "<br>");
+
+    colors.pop();
+
+    document.write("After popping, the colors are: " + colors.join(", "));
+</script>
+
+
+</body>
+</html>
